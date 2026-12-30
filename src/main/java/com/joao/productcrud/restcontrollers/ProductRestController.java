@@ -1,5 +1,7 @@
 package com.joao.productcrud.restcontrollers;
 
+import com.joao.productcrud.services.CreateProductService;
+import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -10,11 +12,13 @@ import org.springframework.web.bind.annotation.RestController;
 @Slf4j
 @RestController
 @RequestMapping(path = {"products"})
+@RequiredArgsConstructor
 public class ProductRestController {
+    private final CreateProductService createProductService;
 
     @PostMapping
     public ResponseEntity<Long> create(@RequestBody ProductRequest productRequest){
         log.info("REQ: {}", productRequest);
-        return ResponseEntity.ok(1L);
+        return this.createProductService.create(productRequest);
     }
 }
