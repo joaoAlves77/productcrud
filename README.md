@@ -4,10 +4,6 @@ API REST para cadastro de produtos, feita com **Java 21**, **Spring Boot 4.2.1**
 
 O sistema expõe as operações de CRUD (Create, Read, Update, Delete) em `/products`. A aplicação segue uma arquitetura em camadas: o controller recebe HTTP, cada caso de uso vive em um service próprio, o repositório persiste no banco e os DTOs separam o contrato da API da entidade JPA.
 
-Repositório: [github.com/joaoAlves77/productcrud](https://github.com/joaoAlves77/productcrud)
-
-Para o roteiro de apresentação na entrevista técnica, veja [docs/APRESENTACAO-ENTREVISTA.md](docs/APRESENTACAO-ENTREVISTA.md).
-
 ---
 
 ## Stack
