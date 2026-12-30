@@ -2,11 +2,10 @@ package com.joao.productcrud.services;
 
 import com.joao.productcrud.entities.Product;
 import com.joao.productcrud.repositories.ProductRepository;
-import com.joao.productcrud.restcontrollers.ProductRequest;
+import com.joao.productcrud.dtos.ProductRequest;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Service;
-
 
 @Service
 @RequiredArgsConstructor

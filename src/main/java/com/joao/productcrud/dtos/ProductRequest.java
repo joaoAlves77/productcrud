@@ -1,4 +1,4 @@
-package com.joao.productcrud.restcontrollers;
+package com.joao.productcrud.dtos;
 
 import lombok.Getter;
 import lombok.Setter;
